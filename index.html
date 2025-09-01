@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account Form</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Create Account</h2>
+    <form id="signupForm">
+      
+      <!-- Full Name -->
+      <label>Full Name</label>
+      <div class="input-group">
+        <i class="fa fa-user"></i>
+        <input type="text" id="fullname" placeholder="Enter your name">
+      </div>
+      <div class="error" id="nameError"></div>
+
+      <!-- Email -->
+      <label>Email Address</label>
+      <div class="input-group">
+        <i class="fa fa-envelope"></i>
+        <input type="email" id="email" placeholder="asmaa@email.com">
+      </div>
+      <div class="error" id="emailError"></div>
+
+      <!-- Phone -->
+      <label>Phone Number</label>
+      <div class="input-group">
+        <i class="fa fa-phone"></i>
+        <input type="tel" id="phone" placeholder="01xxxxxxxxx">
+      </div>
+      <div class="error" id="phoneError"></div>
+
+      <!-- DOB -->
+      <label>Date of Birth</label>
+      <div class="dob">
+        <select id="day"><option>Day</option></select>
+        <select id="month"><option>Month</option></select>
+        <select id="year"><option>Year</option></select>
+      </div>
+
+      <!-- Password -->
+      <label>Password</label>
+      <div class="input-group">
+        <i class="fa fa-lock"></i>
+        <input type="password" id="password" placeholder="Enter a strong password">
+      </div>
+      <div class="password-rules" id="rules">
+        <span id="rule-length">✖ At least 10 characters</span>
+        <span id="rule-number">✖ At least one number</span>
+      </div>
+
+      <!-- Confirm Password -->
+      <label>Confirm Password</label>
+      <div class="input-group">
+        <i class="fa fa-lock"></i>
+        <input type="password" id="confirmPassword" placeholder="Re-enter your password">
+      </div>
+      <div class="error" id="confirmError"></div>
+
+      <!-- Submit -->
+      <button type="submit">Create Account</button>
+    </form>
+  </div>
+
+  <script src="style.js"></script>
+</body>
+</html>

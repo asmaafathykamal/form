@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body {
+  background: #0f0f0f;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.form-container {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  color: #d4af37;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #f2f2f2;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #d4af37;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.input-group input, 
+.input-group select {
+  width: 100%;
+  padding: 12px 40px 12px 40px;
+  border-radius: 8px;
+  border: none;
+  background: #2a2a2a;
+  color: #d4af37;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-group input::placeholder {
+  color: #aaa;
+}
+
+.input-group i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #d4af37;
+}
+
+.dob {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.dob select {
+  flex: 1;
+}
+
+.password-rules {
+  font-size: 12px;
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.password-rules span {
+  display: block;
+  color: red;
+}
+
+.password-rules span.valid {
+  color: limegreen;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(to right, #c89b3c, #8c6d1f);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
